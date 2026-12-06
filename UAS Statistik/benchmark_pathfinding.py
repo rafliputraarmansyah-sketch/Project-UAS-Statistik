@@ -167,7 +167,7 @@ def run_benchmark():
 
         assert dist_d == dist_a, f"Error iterasi {i}: Jarak Dijkstra ({dist_d}) vs A* ({dist_a})"
 
-        result.append([i, round(time_dijkstra_ms, 2), round(time_astar_ms, 2), nodes_d, nodes_a])
+        results.append([i, round(time_dijkstra_ms, 2), round(time_astar_ms, 2), nodes_d, nodes_a])
         print(f"Peta {i:02d} | Dijkstra: {time_dijkstra_ms:.2f} ms ({nodes_d} nodes) | A*: {time_astar_ms:.2f} ms ({nodes_a} nodes)")
 
     csv_filename = 'dataset_pathfinding.csv'
