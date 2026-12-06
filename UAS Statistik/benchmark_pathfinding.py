@@ -174,6 +174,7 @@ def run_benchmark():
     with open(csv_filename, mode='w', newline='') as file:
         writer = csv.writer(file)
         writer.writerow(['Peta', 'Djikstra_ms', 'AStar_ms', 'Djikstra_Nodes', 'Astar_Nodes'])
+        writer.writerows(results)
 
     print(f"\n Benchmarking Selesai! File dataset mentah tersimpan di: {csv_filename}")
 
