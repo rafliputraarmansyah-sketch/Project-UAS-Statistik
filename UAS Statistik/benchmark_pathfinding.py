@@ -146,7 +146,7 @@ def run_benchmark():
 
     print(f"Memulai benchmark pada {num_iterations} peta {grid_size}x{grid_size}...")
 
-    result = []
+    results = []
     random.seed(42)
 
     for i in range(1, num_iterations + 1):
